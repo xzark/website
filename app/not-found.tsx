@@ -1,8 +1,8 @@
 /**
- * Página 404 customizada.
- * Defensiva: serve também para tentativas de acesso a rotas sensíveis
- * (admin sem auth, paths fictícios), retornando o mesmo conteúdo neutro
- * para não vazar informações sobre a existência de rotas internas.
+ * Custom 404 page.
+ * Defensive: also serves attempts to reach sensitive routes
+ * (unauthenticated admin, fictitious paths) with the same neutral content,
+ * so it does not leak whether internal routes exist.
  */
 import Link from "next/link"
 import { ArrowLeft, Home, Search } from "lucide-react"
@@ -29,7 +29,7 @@ export default function NotFound() {
                 <span className="font-serif italic text-primary text-glow">404</span>
               </h1>
               <p className="mt-8 text-balance text-lg leading-relaxed text-muted-foreground md:text-xl">
-                A rota requisitada não existe ou o recurso não está disponível neste contexto.
+                The requested route does not exist or the resource is not available in this context.
               </p>
               <p className="mt-3 font-mono text-[11px] text-muted-foreground">
                 request_id: 7e3a-9c1d-4b82-fa5e
@@ -43,7 +43,7 @@ export default function NotFound() {
                 >
                   <Link href="/">
                     <Home className="size-4" />
-                    Voltar ao início
+                    Back to home
                   </Link>
                 </Button>
                 <Button
@@ -54,7 +54,7 @@ export default function NotFound() {
                 >
                   <Link href="/contact">
                     <Search className="size-4" />
-                    Reportar problema
+                    Report a problem
                   </Link>
                 </Button>
               </div>
@@ -64,7 +64,7 @@ export default function NotFound() {
                 className="mt-8 inline-flex items-center gap-1.5 text-xs text-muted-foreground transition-colors hover:text-foreground"
               >
                 <ArrowLeft className="size-3.5" />
-                Página anterior
+                Previous page
               </Link>
             </div>
           </div>

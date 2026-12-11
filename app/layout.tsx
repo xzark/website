@@ -3,7 +3,7 @@ import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google"
 import { CookieAnalytics, CookieConsentBanner } from "@/components/legal/cookie-consent"
 import "./globals.css"
 
-// Fontes — Geist Sans (UI), Geist Mono (código/acentos), Instrument Serif (acentos editoriais)
+// Fonts — Geist Sans (UI), Geist Mono (code/accents), Instrument Serif (editorial accents)
 const geistSans = Geist({
   subsets: ["latin"],
   variable: "--font-geist-sans",
@@ -22,7 +22,7 @@ const instrumentSerif = Instrument_Serif({
   display: "swap",
 })
 
-// Metadata global — SEO otimizado, defensivo
+// Global metadata — optimized and defensive for SEO
 export const metadata: Metadata = {
   metadataBase: new URL("https://xzark.co"),
   title: {
@@ -30,12 +30,10 @@ export const metadata: Metadata = {
     template: "%s — xZark",
   },
   description:
-    "Infraestrutura de cibersegurança e privacidade para sistemas digitais modernos. Autenticação, proteção de aplicações e engenharia de segurança em evolução.",
+    "Cybersecurity and privacy infrastructure for modern digital systems. Authentication, application protection, and security engineering in continuous evolution.",
   keywords: [
     "cybersecurity",
-    "cibersegurança",
     "privacy",
-    "privacidade",
     "zero trust",
     "infrastructure",
   ],
@@ -52,21 +50,20 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    locale: "pt_BR",
-    alternateLocale: ["en_US", "es_ES"],
+    locale: "en_US",
     url: "https://xzark.co",
     siteName: "xZark",
     title: "xZark — Cybersecurity & Privacy Infrastructure",
     description:
-      "Pesquisa em cibersegurança e privacidade para sistemas digitais modernos.",
+      "Research in cybersecurity and privacy for modern digital systems.",
   },
   twitter: {
     card: "summary_large_image",
     title: "xZark — Cybersecurity & Privacy Infrastructure",
     description:
-      "Pesquisa em cibersegurança e privacidade para sistemas digitais modernos.",
+      "Research in cybersecurity and privacy for modern digital systems.",
   },
-  // Robots — defensivo, sem indexar áreas sensíveis (configurado via robots.ts)
+  // Robots — defensive; sensitive areas are kept out of the index (configured in robots.ts)
   robots: {
     index: true,
     follow: true,
@@ -107,7 +104,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="pt-BR"
+      lang="en"
       className={`${geistSans.variable} ${geistMono.variable} ${instrumentSerif.variable} dark bg-background`}
       suppressHydrationWarning
     >

@@ -1,6 +1,6 @@
 /**
- * Logo xZark — marca textual minimalista com mark gráfico.
- * Inspirado em Vercel/Linear: símbolo geométrico + wordmark.
+ * xZark logo — minimal wordmark with a graphic mark.
+ * Inspired by Vercel/Linear: geometric symbol + wordmark.
  */
 import Link from "next/link"
 import { cn } from "@/lib/utils"
@@ -14,7 +14,7 @@ export function Logo({ className, showText = true }: LogoProps) {
   return (
     <Link
       href="/"
-      aria-label="xZark — página inicial"
+      aria-label="xZark — home page"
       className={cn(
         "group inline-flex items-center gap-2.5 text-foreground transition-opacity hover:opacity-90",
         className,

@@ -1,12 +1,12 @@
 "use client"
 
 /**
- * Global Error — fallback de último recurso quando o root layout falha.
- * Não pode importar nada do tema; renderiza HTML/CSS auto-contido.
+ * Global Error — last-resort fallback when the root layout fails.
+ * Cannot import anything from the theme; renders self-contained HTML/CSS.
  */
 export default function GlobalError({ reset }: { reset: () => void }) {
   return (
-    <html lang="pt-BR">
+    <html lang="en">
       <body
         style={{
           margin: 0,
@@ -31,7 +31,7 @@ export default function GlobalError({ reset }: { reset: () => void }) {
               marginBottom: 8,
             }}
           >
-            Falha crítica
+            Critical failure
           </div>
           <h1
             style={{
@@ -41,11 +41,11 @@ export default function GlobalError({ reset }: { reset: () => void }) {
               margin: "0 0 12px",
             }}
           >
-            Servico indisponível
+            Service unavailable
           </h1>
           <p style={{ color: "#aaa", fontSize: 14, lineHeight: 1.6, margin: "0 0 24px" }}>
-            Houve um problema crítico ao carregar a aplicação. Tente recarregar
-            a página ou volte mais tarde.
+            A critical problem occurred while loading the application. Try reloading
+            the page or come back later.
           </p>
           <button
             onClick={reset}
@@ -60,7 +60,7 @@ export default function GlobalError({ reset }: { reset: () => void }) {
               fontWeight: 500,
             }}
           >
-            Recarregar
+            Reload
           </button>
         </div>
       </body>

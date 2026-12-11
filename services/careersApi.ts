@@ -57,6 +57,6 @@ export function getCareersApiError(error: unknown) {
   return "We couldn't submit your application right now. Please try again later."
 }
 
-// A API externa deve repetir estas validações e implementar autenticação, rate limiting,
-// CORS, CSRF quando aplicável, malware scanning, storage privado, controle de acesso,
-// nomes aleatórios, logs de segurança e prepared statements no banco.
+// The external API must repeat these validations and implement authentication, rate limiting,
+// CORS, CSRF where applicable, malware scanning, private storage, access control,
+// random file names, security logs, and prepared statements in the database.

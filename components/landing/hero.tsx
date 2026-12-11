@@ -1,15 +1,13 @@
 "use client"
 
 /**
- * Hero da landing — composição editorial com headline serif/sans,
- * grid futurista, preview de terminal e CTAs.
- * Inspirada na referência Jaguar·Glow (estética premium dark).
+ * Landing hero — editorial composition with a serif/sans headline,
+ * a futuristic grid, a terminal preview, and CTAs.
  */
 import { motion } from "framer-motion"
 import Link from "next/link"
 import { ArrowUpRight } from "lucide-react"
 import { GridBackground } from "@/components/site/grid-background"
-import { LocaleText } from "@/components/site/locale-text"
 import { Button } from "@/components/ui/button"
 
 export function Hero() {
@@ -28,12 +26,12 @@ export function Hero() {
           <div className="inline-flex items-center gap-2 rounded-full border border-border/80 bg-card/60 px-3 py-1 backdrop-blur">
             <span aria-hidden className="size-1.5 animate-pulse-soft rounded-full bg-success" />
             <span className="font-mono text-[10.5px] uppercase tracking-[0.2em] text-muted-foreground">
-              <LocaleText pt="Conceitos de segurança — em evolução" en="Security concepts — evolving" />
+              Security concepts — evolving
             </span>
           </div>
         </motion.div>
 
-        {/* Editorial line — inspirada na ref. com data limitada */}
+        {/* Editorial line */}
         <motion.div
           initial={{ opacity: 0, y: 8 }}
           animate={{ opacity: 1, y: 0 }}
@@ -42,10 +40,10 @@ export function Hero() {
         >
           <div>
             <p className="font-mono text-[10.5px] uppercase tracking-[0.2em] text-primary">
-              <LocaleText pt="Infraestrutura pública — visão técnica" en="Public infrastructure — technical view" />
+              Public infrastructure — technical view
             </p>
             <p className="mt-2 max-w-md text-sm leading-relaxed text-muted-foreground">
-              <LocaleText pt="Visão técnica de infraestrutura zero-trust, com pesquisa em autenticação forte, isolamento e rastreabilidade verificável." en="A technical view of zero-trust infrastructure, exploring strong authentication, isolation, and verifiable traceability." />
+              A technical view of zero-trust infrastructure, exploring strong authentication, isolation, and verifiable traceability.
             </p>
           </div>
           <div className="md:text-right">
@@ -53,7 +51,7 @@ export function Hero() {
               Status
             </p>
             <p className="mt-2 font-mono text-[11px] text-muted-foreground">
-              <LocaleText pt="Pesquisa e desenvolvimento" en="Research and development" />
+              Research and development
             </p>
           </div>
         </motion.div>
@@ -78,7 +76,7 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="mt-8 max-w-xl text-pretty text-base leading-relaxed text-muted-foreground md:text-lg"
         >
-          <LocaleText pt="A xZark explora ideias de cibersegurança e privacidade por meio de pesquisa técnica, engenharia e princípios de segurança por design." en="xZark explores cybersecurity and privacy through technical research, engineering, and secure-by-design principles." />
+          xZark explores cybersecurity and privacy through technical research, engineering, and secure-by-design principles.
         </motion.p>
 
         {/* CTAs */}
@@ -94,7 +92,7 @@ export function Hero() {
             className="h-11 rounded-md bg-foreground px-5 text-sm font-medium text-background hover:bg-foreground/90"
           >
             <Link href="/contact">
-              <LocaleText pt="Fale com a equipe" en="Contact our team" />
+              Contact our team
               <ArrowUpRight className="ml-1 size-4" />
             </Link>
           </Button>
@@ -114,7 +112,7 @@ export function Hero() {
   )
 }
 
-/** Preview de terminal — efeito glassmorphism, conteúdo técnico real */
+/** Terminal preview — glassmorphism effect with realistic technical content */
 function TerminalPreview() {
   return (
     <div className="relative mx-auto max-w-4xl">
@@ -175,12 +173,12 @@ function TerminalPreview() {
 
           <aside className="hidden border-l border-border/60 bg-background/30 p-5 md:block">
             <p className="font-mono text-[10.5px] uppercase tracking-[0.2em] text-muted-foreground">
-              Conceito de operação
+              Operating concept
             </p>
             <div className="mt-4 space-y-4 text-sm leading-relaxed text-muted-foreground">
-              <p>Políticas explícitas.</p>
-              <p>Identidade em cada camada.</p>
-              <p>Eventos rastreáveis.</p>
+              <p>Explicit policies.</p>
+              <p>Identity at every layer.</p>
+              <p>Traceable events.</p>
             </div>
           </aside>
         </div>

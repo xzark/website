@@ -28,7 +28,7 @@ function label(country: CountryCode) {
 
 function placeholder(country: CountryCode) {
   const example = getExampleNumber(country, examples)
-  return example ? new AsYouType(country).input(example.nationalNumber) : "Número de telefone"
+  return example ? new AsYouType(country).input(example.nationalNumber) : "Phone number"
 }
 
 export function InternationalPhoneInput({ country, value, onCountryChange, onChange, onBlur }: InternationalPhoneInputProps) {
@@ -56,7 +56,7 @@ export function InternationalPhoneInput({ country, value, onCountryChange, onCha
 
   return <div className="flex min-w-0 gap-2">
     <div className="relative shrink-0">
-      <button type="button" aria-expanded={isOpen} aria-haspopup="listbox" onClick={() => setIsOpen((open) => !open)} className="flex h-10 items-center gap-2 border border-input bg-background px-3 text-sm hover:bg-accent" aria-label={`País: ${label(country)}`}>
+      <button type="button" aria-expanded={isOpen} aria-haspopup="listbox" onClick={() => setIsOpen((open) => !open)} className="flex h-10 items-center gap-2 border border-input bg-background px-3 text-sm hover:bg-accent" aria-label={`Country: ${label(country)}`}>
         <span aria-hidden="true" className="text-lg">{flag(country)}</span><span className="font-mono text-xs">+{callingCode}</span><ChevronDown className="size-3.5 text-muted-foreground" />
       </button>
       {isOpen && <div className="absolute left-0 top-12 z-20 w-72 border border-border bg-popover p-2 shadow-xl">
@@ -66,7 +66,7 @@ export function InternationalPhoneInput({ country, value, onCountryChange, onCha
         </div>
       </div>}
     </div>
-    <Input inputMode="tel" autoComplete="tel-national" value={value} onChange={(event) => handleChange(event.target.value)} onBlur={onBlur} placeholder={placeholder(country)} aria-label={`Número de telefone em ${label(country)}`} className={cn("min-w-0 flex-1", value && "font-mono")} />
+    <Input inputMode="tel" autoComplete="tel-national" value={value} onChange={(event) => handleChange(event.target.value)} onBlur={onBlur} placeholder={placeholder(country)} aria-label={`Phone number in ${label(country)}`} className={cn("min-w-0 flex-1", value && "font-mono")} />
   </div>
 }
 

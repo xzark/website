@@ -5,8 +5,8 @@ import { Footer } from "@/components/site/footer"
 import { CareersPage } from "@/components/careers/careers-page"
 
 export const metadata: Metadata = {
-  title: "Carreiras — Junte-se à xZark",
-  description: "Conheça a cultura, os princípios e as oportunidades abertas na xZark.",
+  title: "Careers — Join xZark",
+  description: "Explore xZark's culture, principles, and open roles.",
 }
 
 export default function CareersRoute() {

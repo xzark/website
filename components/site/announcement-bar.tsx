@@ -1,17 +1,16 @@
 /**
- * AnnouncementBar — barra superior com mensagens em marquee infinito.
- * Inspirada na referência Jaguar·Glow, adaptada ao tom técnico/cyber.
+ * AnnouncementBar — top bar with messages in an endless marquee.
  */
 import { announcements } from "@/lib/site-config"
 
 export function AnnouncementBar() {
-  // Duplicamos as mensagens para criar loop contínuo sem cortes
+  // Duplicate the messages to create a seamless loop
   const items = [...announcements, ...announcements]
 
   return (
     <div
       role="region"
-      aria-label="Anúncios xZark"
+      aria-label="xZark announcements"
       className="relative w-full border-b border-border/60 bg-background/80 backdrop-blur-md"
     >
       <div className="relative flex h-9 overflow-hidden">

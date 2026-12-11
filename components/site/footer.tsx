@@ -1,25 +1,24 @@
 /**
- * Footer corporativo — links institucionais e legais.
- * Inspirado em Vercel/Stripe: tipografia clara, hierarquia óbvia.
+ * Corporate footer — institutional and legal links.
+ * Clear typography and an obvious hierarchy.
  */
 import Link from "next/link"
 import { Logo } from "./logo"
 import { siteConfig } from "@/lib/site-config"
 import { Github, Linkedin, Twitter } from "lucide-react"
-import { LocaleText } from "@/components/site/locale-text"
 
 const cols = [
   {
-    title: "Empresa",
+    title: "Company",
     links: [
-      { label: "Sobre", href: "/about" },
-      { label: "Segurança", href: "/security" },
-      { label: "Contato", href: "/contact" },
-      { label: "Carreiras — Junte-se à xZark", href: "/careers" },
+      { label: "About", href: "/about" },
+      { label: "Security", href: "/security" },
+      { label: "Contact", href: "/contact" },
+      { label: "Careers", href: "/careers" },
     ],
   },
   {
-    title: "LEGAL & TRUST",
+    title: "Legal & Trust",
     links: [
       { label: "FAQ", href: "/faq" },
       { label: "Terms of Service", href: "/terms" },
@@ -33,16 +32,16 @@ const cols = [
 export function Footer() {
   return (
     <footer className="relative border-t border-border/60 bg-background">
-      {/* linha de glow superior */}
+      {/* Top glow line */}
       <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-primary/40 to-transparent" />
 
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid grid-cols-2 gap-10 md:grid-cols-4">
-          {/* Marca + descrição */}
+          {/* Brand + description */}
           <div className="col-span-2">
             <Logo />
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">
-              <LocaleText pt="Pesquisa em cibersegurança e privacidade, com foco em clareza técnica e princípios verificáveis." en="Cybersecurity and privacy research focused on technical clarity and verifiable principles." />
+              Cybersecurity and privacy research focused on technical clarity and verifiable principles.
             </p>
             <div className="mt-6 flex items-center gap-2">
               <a
@@ -72,7 +71,7 @@ export function Footer() {
           {cols.map((col) => (
             <div key={col.title}>
               <h3 className="font-mono text-[10.5px] uppercase tracking-[0.2em] text-muted-foreground">
-                <LocaleText pt={col.title} en={({ Empresa: "Company" } as Record<string, string>)[col.title] ?? col.title} />
+                {col.title}
               </h3>
               <ul className="mt-4 space-y-2.5">
                 {col.links.map((l) => (
@@ -90,10 +89,10 @@ export function Footer() {
           ))}
         </div>
 
-        {/* Linha inferior */}
+        {/* Bottom row */}
         <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-border/60 pt-6 md:flex-row md:items-center">
           <p className="font-mono text-[11px] text-muted-foreground">
-            &copy; {new Date().getFullYear()} {siteConfig.name}. Todos os direitos reservados.
+            &copy; {new Date().getFullYear()} {siteConfig.name}. All rights reserved.
           </p>
           <div className="font-mono text-[11px] text-muted-foreground">
             <span>{siteConfig.domain}</span>

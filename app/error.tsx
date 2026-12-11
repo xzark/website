@@ -1,8 +1,8 @@
 "use client"
 
 /**
- * Error Boundary — captura erros não tratados em rotas filhas.
- * Não expõe stack trace nem mensagem técnica ao usuário final.
+ * Error Boundary — catches unhandled errors in child routes.
+ * Does not expose stack traces or technical messages to the end user.
  */
 import { useEffect } from "react"
 import Link from "next/link"
@@ -33,30 +33,30 @@ export default function Error({
           <AlertTriangle className="size-6 text-amber-400" />
         </div>
         <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
-          Erro interno
+          Internal error
         </p>
         <h1 className="mb-3 text-balance font-serif text-3xl italic text-foreground">
-          Algo inesperado aconteceu
+          Something unexpected happened
         </h1>
         <p className="mb-2 text-pretty text-sm leading-relaxed text-muted-foreground">
-          Nossa equipe foi notificada automaticamente. Você pode tentar novamente
-          ou voltar para a página inicial.
+          Our team has been notified automatically. You can try again
+          or return to the home page.
         </p>
         {error.digest && (
           <p className="mb-6 font-mono text-[11px] text-muted-foreground/60">
-            Referência: {error.digest}
+            Reference: {error.digest}
           </p>
         )}
         <div className="flex flex-wrap items-center justify-center gap-3">
           <Button onClick={reset} variant="outline" className="h-9 text-[13px]">
             <RotateCcw className="size-3.5" />
-            Tentar novamente
+            Try again
           </Button>
           <Button
             asChild
             className="h-9 bg-foreground text-[13px] text-background hover:bg-foreground/90"
           >
-            <Link href="/">Voltar ao início</Link>
+            <Link href="/">Back to home</Link>
           </Button>
         </div>
       </div>
