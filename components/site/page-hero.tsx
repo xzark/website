@@ -1,6 +1,6 @@
 /**
- * PageHero — hero compacto reutilizado em páginas internas.
- * Mantém consistência visual: eyebrow + headline serif/sans + descrição.
+ * PageHero — compact hero reused across inner pages.
+ * Keeps visual consistency: eyebrow + serif/sans headline + description.
  */
 import { GridBackground } from "./grid-background"
 

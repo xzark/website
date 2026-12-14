@@ -1,9 +1,9 @@
 "use client"
 
 /**
- * ContactForm — formulário de contato controlado, sem backend.
- * Submissão simulada apenas para feedback visual; integração real
- * deve ser plugada em Server Action no momento do deploy.
+ * ContactForm — controlled contact form without a backend.
+ * Submission is simulated for visual feedback only; the real integration
+ * should be wired to a Server Action at deploy time.
  */
 import { useState } from "react"
 import Link from "next/link"
@@ -51,9 +51,9 @@ export function ContactForm() {
           <Check className="size-5 text-primary" />
         </div>
         <div>
-          <h3 className="text-lg font-medium">Validação concluída.</h3>
+          <h3 className="text-lg font-medium">Validation complete.</h3>
           <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
-            O formulário está pronto, mas o envio ainda não está conectado a um backend. Nenhuma mensagem foi transmitida.
+            The form is ready, but submission is not yet connected to a backend. No message was sent.
           </p>
         </div>
         <Button
@@ -62,7 +62,7 @@ export function ContactForm() {
           onClick={() => { setStatus("idle"); setIssues([]) }}
           className="border border-border/80"
         >
-          Editar mensagem
+          Edit message
         </Button>
       </div>
     )
@@ -71,62 +71,62 @@ export function ContactForm() {
   return (
     <form onSubmit={handleSubmit} className="space-y-5">
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
-        <Field id="name" label="Nome">
+        <Field id="name" label="Name">
           <Input
             id="name"
             name="name"
             required
             autoComplete="name"
-            placeholder="Maria Silva"
+            placeholder="Jane Doe"
             className="h-10 bg-background/60"
           />
         </Field>
-        <Field id="email" label="Email corporativo">
+        <Field id="email" label="Work email">
           <Input
             id="email"
             name="email"
             type="email"
             required
             autoComplete="email"
-            placeholder="maria@empresa.com"
+            placeholder="jane@company.com"
             className="h-10 bg-background/60"
           />
         </Field>
       </div>
 
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
-        <Field id="company" label="Empresa">
+        <Field id="company" label="Company">
           <Input
             id="company"
             name="company"
             required
             autoComplete="organization"
-            placeholder="Nome da empresa"
+            placeholder="Company name"
             className="h-10 bg-background/60"
           />
         </Field>
-        <Field id="topic" label="Assunto">
+        <Field id="topic" label="Topic">
           <Select value={topic} onValueChange={setTopic} name="topic">
             <SelectTrigger id="topic" className="h-10 bg-background/60">
-              <SelectValue placeholder="Selecione" />
+              <SelectValue placeholder="Select" />
             </SelectTrigger>
             <SelectContent>
-              <SelectItem value="security">Reporte de segurança</SelectItem>
-              <SelectItem value="press">Imprensa</SelectItem>
-              <SelectItem value="career">Carreiras</SelectItem>
-              <SelectItem value="other">Outro</SelectItem>
+              <SelectItem value="security">Security report</SelectItem>
+              <SelectItem value="press">Press</SelectItem>
+              <SelectItem value="career">Careers</SelectItem>
+              <SelectItem value="other">Other</SelectItem>
             </SelectContent>
           </Select>
         </Field>
       </div>
 
-      <Field id="message" label="Mensagem">
+      <Field id="message" label="Message">
         <Textarea
           id="message"
           name="message"
           required
           rows={5}
-          placeholder="Conte sobre seu desafio de segurança, infraestrutura atual e o que está buscando."
+          placeholder="Tell us about your security challenge, your current infrastructure, and what you are looking for."
           className="resize-y bg-background/60"
         />
       </Field>
@@ -146,24 +146,24 @@ export function ContactForm() {
           className="mt-0.5 size-4 rounded border-border bg-background/60 text-primary focus:ring-primary/40"
         />
         <label htmlFor="consent" className="text-xs leading-relaxed text-muted-foreground">
-          Concordo com a{" "}
+          I agree to the{" "}
           <Link href="/privacy" className="text-foreground underline-offset-4 hover:underline">
-            Política de Privacidade
+            Privacy Policy
           </Link>{" "}
-          e o tratamento dos meus dados conforme descrito.
+          and to the processing of my data as described.
         </label>
       </div>
 
       <div className="flex items-center justify-between gap-4 pt-2">
         <p className="font-mono text-[10.5px] uppercase tracking-[0.18em] text-muted-foreground">
-          Validação local · sem transmissão
+          Local validation · nothing is sent
         </p>
         <Button
           type="submit"
           disabled={status === "loading"}
           className="h-10 rounded-md bg-foreground px-5 text-sm font-medium text-background hover:bg-foreground/90 disabled:opacity-70"
         >
-          Validar mensagem
+          Validate message
           <Send className="size-4" />
         </Button>
       </div>

@@ -1,7 +1,7 @@
 import type { LucideIcon } from "lucide-react"
 import { Code2, LockKeyhole, Network, Radar } from "lucide-react"
 
-export type WorkModel = "Remoto" | "Híbrido" | "Presencial"
+export type WorkModel = "Remote" | "Hybrid" | "On-site"
 export type JobStatus = "open" | "closed"
 
 export interface JobOpening {
@@ -22,20 +22,20 @@ export interface JobOpening {
 
 export const culturePrinciples = [
   {
-    label: "Clareza antes de velocidade",
-    description: "Decisões explícitas, documentação objetiva e espaço para fazer as perguntas difíceis.",
+    label: "Clarity before speed",
+    description: "Explicit decisions, objective documentation, and room to ask the hard questions.",
   },
   {
-    label: "Segurança como prática",
-    description: "Tratamos segurança e privacidade como propriedades do produto, não como uma etapa final.",
+    label: "Security as practice",
+    description: "We treat security and privacy as product properties, not as a final step.",
   },
   {
-    label: "Trabalho com autonomia",
-    description: "Responsabilidade próxima do contexto, com confiança, rigor e comunicação assíncrona.",
+    label: "Autonomy with accountability",
+    description: "Ownership close to the context, with trust, rigor, and asynchronous communication.",
   },
   {
-    label: "Curiosidade aplicada",
-    description: "Investigamos sistemas complexos e transformamos aprendizados em decisões melhores.",
+    label: "Applied curiosity",
+    description: "We investigate complex systems and turn what we learn into better decisions.",
   },
 ]
 
@@ -45,22 +45,22 @@ export const jobOpenings: JobOpening[] = [
     title: "Security Platform Engineer",
     department: "Engineering",
     location: "Global / Americas",
-    model: "Remoto",
+    model: "Remote",
     type: "Full-time",
     status: "open",
-    summary: "Construa os primitives que tornam segurança e privacidade parte natural do desenvolvimento.",
-    description: "Você trabalhará na fundação técnica dos produtos xZark, criando sistemas claros, resilientes e observáveis para equipes que operam aplicações críticas.",
+    summary: "Build the primitives that make security and privacy a natural part of development.",
+    description: "You will work on the technical foundation of xZark products, building clear, resilient, and observable systems for teams that run critical applications.",
     responsibilities: [
-      "Projetar e implementar componentes de plataforma com foco em identidade, políticas e observabilidade.",
-      "Colaborar com produto e engenharia para transformar problemas de segurança em interfaces simples.",
-      "Revisar decisões técnicas e contribuir para padrões de qualidade e operação.",
+      "Design and implement platform components focused on identity, policies, and observability.",
+      "Work with product and engineering to turn security problems into simple interfaces.",
+      "Review technical decisions and contribute to quality and operational standards.",
     ],
     requirements: [
-      "Experiência profissional com sistemas distribuídos ou infraestrutura de produção.",
-      "Domínio de uma linguagem de backend e fundamentos de redes e sistemas operacionais.",
-      "Comunicação escrita clara e interesse genuíno por segurança aplicada.",
+      "Professional experience with distributed systems or production infrastructure.",
+      "Proficiency in one backend language and fundamentals of networking and operating systems.",
+      "Clear written communication and a genuine interest in applied security.",
     ],
-    niceToHave: ["Experiência com Go, Rust ou TypeScript", "Familiaridade com zero-trust e cloud infrastructure"],
+    niceToHave: ["Experience with Go, Rust, or TypeScript", "Familiarity with zero-trust and cloud infrastructure"],
     icon: Code2,
   },
   {
@@ -68,22 +68,22 @@ export const jobOpenings: JobOpening[] = [
     title: "Application Security Researcher",
     department: "Security",
     location: "Global / Americas",
-    model: "Remoto",
+    model: "Remote",
     type: "Full-time",
     status: "open",
-    summary: "Investigue como aplicações falham e ajude a criar defesas melhores.",
-    description: "A posição combina pesquisa prática, análise de produtos e colaboração próxima com engenharia para elevar o nível de segurança das soluções xZark.",
+    summary: "Investigate how applications fail and help build better defenses.",
+    description: "This role combines hands-on research, product analysis, and close collaboration with engineering to raise the security bar for xZark solutions.",
     responsibilities: [
-      "Pesquisar classes de vulnerabilidade e padrões de abuso em aplicações modernas.",
-      "Criar reproduções, recomendações e ferramentas que acelerem a correção de riscos.",
-      "Compartilhar descobertas com clareza, dentro e fora da equipe.",
+      "Research vulnerability classes and abuse patterns in modern applications.",
+      "Build reproductions, recommendations, and tools that speed up risk remediation.",
+      "Share findings clearly, inside and outside the team.",
     ],
     requirements: [
-      "Experiência com segurança de aplicações, pentest ou engenharia reversa.",
-      "Capacidade de explicar riscos técnicos para diferentes públicos.",
-      "Postura ética e cuidadosa ao lidar com informações sensíveis.",
+      "Experience with application security, penetration testing, or reverse engineering.",
+      "Ability to explain technical risks to different audiences.",
+      "An ethical and careful approach when handling sensitive information.",
     ],
-    niceToHave: ["Pesquisa pública ou participação em comunidades de segurança", "Conhecimento de supply chain security"],
+    niceToHave: ["Public research or participation in security communities", "Knowledge of supply chain security"],
     icon: LockKeyhole,
   },
   {
@@ -91,14 +91,14 @@ export const jobOpenings: JobOpening[] = [
     title: "Network Reliability Engineer",
     department: "Infrastructure",
     location: "Global / Americas",
-    model: "Híbrido",
+    model: "Hybrid",
     type: "Full-time",
     status: "closed",
-    summary: "Ajude a desenhar redes previsíveis para sistemas que não podem depender de suposições.",
-    description: "Esta posição está temporariamente encerrada, mas mantemos o perfil publicado para sinalizar as competências que buscamos em futuras aberturas.",
-    responsibilities: ["Modelar topologias e políticas de tráfego", "Criar ferramentas de diagnóstico", "Participar de revisões de confiabilidade"],
-    requirements: ["Experiência com redes e sistemas distribuídos", "Pensamento sistemático e documentação clara"],
-    niceToHave: ["Experiência com service mesh", "Automação de infraestrutura"],
+    summary: "Help design predictable networks for systems that cannot rely on assumptions.",
+    description: "This position is temporarily closed, but we keep the profile published to signal the skills we look for in future openings.",
+    responsibilities: ["Model traffic topologies and policies", "Build diagnostic tools", "Take part in reliability reviews"],
+    requirements: ["Experience with networks and distributed systems", "Systematic thinking and clear documentation"],
+    niceToHave: ["Experience with service mesh", "Infrastructure automation"],
     icon: Network,
   },
 ]

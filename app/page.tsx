@@ -6,8 +6,8 @@ import { Features } from "@/components/landing/features"
 import { CTA } from "@/components/landing/cta"
 
 /**
- * Landing page xZark
- * Composição: anúncios, navegação, hero editorial, princípios técnicos e CTA.
+ * xZark landing page
+ * Composition: announcements, navigation, editorial hero, technical principles, and CTA.
  */
 export default function HomePage() {
   return (

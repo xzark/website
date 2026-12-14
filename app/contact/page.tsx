@@ -5,32 +5,31 @@ import { Footer } from "@/components/site/footer"
 import { PageHero } from "@/components/site/page-hero"
 import { ContactForm } from "@/components/contact/contact-form"
 import { Mail, Shield } from "lucide-react"
-import { LocaleText } from "@/components/site/locale-text"
 
 export const metadata: Metadata = {
-  title: "Contato",
+  title: "Contact",
   description:
-    "Entre em contato com a xZark para assuntos gerais, relatos de segurança, imprensa ou carreiras.",
+    "Get in touch with xZark for general questions, security reports, press, or careers.",
 }
 
 const channels = [
   {
     icon: Shield,
-    title: "Segurança",
-    description: "Reporte de vulnerabilidades e bug bounty (PGP disponível).",
+    title: "Security",
+    description: "Vulnerability reporting and bug bounty (PGP available).",
     contact: "security@xzark.co",
-    responseTime: "Canal público",
+    responseTime: "Public channel",
   },
   {
     icon: Mail,
-    title: "Imprensa",
-    description: "Releases, entrevistas e materiais de mídia.",
+    title: "Press",
+    description: "Releases, interviews, and media materials.",
     contact: "press@xzark.co",
-    responseTime: "Canal público",
+    responseTime: "Public channel",
   },
 ]
 
-/** Página Contact — formulário + canais diretos */
+/** Contact page — form and direct channels */
 export default function ContactPage() {
   return (
     <>
@@ -38,22 +37,22 @@ export default function ContactPage() {
       <Header />
       <main>
         <PageHero
-          eyebrow={<LocaleText pt="Contato" en="Contact" />}
-          title={<LocaleText pt={<>Vamos <span className="font-serif italic text-primary">conversar</span>.</>} en={<>Let&apos;s <span className="font-serif italic text-primary">talk</span>.</>} />}
-          description={<LocaleText pt="Engenheiros falam com engenheiros. Sem SDR genérico, sem script — apenas pessoas que entendem o que você está construindo." en="Engineers talk to engineers. No generic SDRs, no scripts — just people who understand what you are building." />}
+          eyebrow="Contact"
+          title={<>Let&apos;s <span className="font-serif italic text-primary">talk</span>.</>}
+          description="Engineers talk to engineers. No generic SDRs, no scripts — just people who understand what you are building."
         />
 
         <section className="border-b border-border/60 bg-background py-20 md:py-28">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="grid gap-12 md:grid-cols-12">
-              {/* Formulário */}
+              {/* Form */}
               <div className="md:col-span-7">
                 <div className="rounded-xl border border-border/80 bg-card p-6 md:p-8">
                   <h2 className="text-2xl font-medium tracking-tight">
-                    Envie uma mensagem
+                    Send a message
                   </h2>
                   <p className="mt-2 text-sm text-muted-foreground">
-                    Escolha o canal correspondente. O envio do formulário será conectado a um backend em uma próxima etapa.
+                    Choose the topic that fits best. Form submission will be connected to a backend in a future step.
                   </p>
                   <div className="mt-8">
                     <ContactForm />
@@ -61,10 +60,10 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              {/* Canais */}
+              {/* Channels */}
               <div className="md:col-span-5">
                 <h2 className="font-mono text-[10.5px] uppercase tracking-[0.2em] text-muted-foreground">
-                  Canais diretos
+                  Direct channels
                 </h2>
                 <div className="mt-4 space-y-3">
                   {channels.map((c) => {

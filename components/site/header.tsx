@@ -1,8 +1,8 @@
 "use client"
 
 /**
- * Header principal — navegação top com glassmorphism, busca e CTA.
- * Esconde anúncios em scroll para foco no conteúdo.
+ * Main header — top navigation with glassmorphism, search, and CTA.
+ * Hides announcements on scroll to keep focus on the content.
  */
 import Link from "next/link"
 import { useEffect, useState } from "react"
@@ -32,11 +32,11 @@ export function Header() {
       )}
     >
       <div className="mx-auto flex h-14 max-w-7xl items-center justify-between gap-6 px-4 sm:px-6 lg:px-8">
-        {/* Esquerda — logo + nav */}
+        {/* Left — logo + nav */}
         <div className="flex items-center gap-8">
           <Logo />
           <nav
-            aria-label="Navegação principal"
+            aria-label="Main navigation"
             className="hidden items-center gap-1 md:flex"
           >
             {mainNav.map((item) => (
@@ -51,11 +51,11 @@ export function Header() {
           </nav>
         </div>
 
-        {/* Direita — ações */}
+        {/* Right — actions */}
         <div className="flex items-center gap-2">
           <button
             type="button"
-            aria-label="Buscar"
+            aria-label="Search"
             className="hidden size-8 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-accent/40 hover:text-foreground md:inline-flex"
           >
             <Search className="size-4" />
@@ -64,11 +64,11 @@ export function Header() {
             href="/contact"
             className="hidden text-[13px] text-muted-foreground transition-colors hover:text-foreground md:inline-flex md:items-center md:px-3 md:py-1.5"
           >
-            Contato
+            Contact
           </Link>
           <button
             type="button"
-            aria-label={mobileOpen ? "Fechar menu" : "Abrir menu"}
+            aria-label={mobileOpen ? "Close menu" : "Open menu"}
             aria-expanded={mobileOpen}
             onClick={() => setMobileOpen((v) => !v)}
             className="inline-flex size-8 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-accent/40 hover:text-foreground md:hidden"
@@ -82,7 +82,7 @@ export function Header() {
       {mobileOpen && (
         <div className="border-t border-border/60 bg-background/95 backdrop-blur-xl md:hidden">
           <nav
-            aria-label="Navegação móvel"
+            aria-label="Mobile navigation"
             className="mx-auto flex max-w-7xl flex-col gap-1 px-4 py-4 sm:px-6"
           >
             {mainNav.map((item) => (
@@ -100,7 +100,7 @@ export function Header() {
               onClick={() => setMobileOpen(false)}
               className="rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:bg-accent/40 hover:text-foreground"
             >
-              Contato
+              Contact
             </Link>
           </nav>
         </div>
