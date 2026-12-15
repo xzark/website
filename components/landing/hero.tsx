@@ -1,229 +1,56 @@
-"use client"
-
-/**
- * Landing hero — editorial composition with a serif/sans headline,
- * a futuristic grid, a terminal preview, and CTAs.
- */
-import { motion } from "framer-motion"
 import Link from "next/link"
-import { ArrowUpRight } from "lucide-react"
-import { GridBackground } from "@/components/site/grid-background"
+import { ArrowDown, ArrowUpRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import { siteConfig } from "@/lib/site-config"
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden border-b border-border/60">
-      <GridBackground />
-
-      <div className="relative mx-auto max-w-7xl px-4 pt-20 pb-24 sm:px-6 sm:pt-24 lg:px-8 lg:pt-32 lg:pb-32">
-        {/* Eyebrow */}
-        <motion.div
-          initial={{ opacity: 0, y: 8 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
-          className="flex items-center gap-3"
-        >
-          <div className="inline-flex items-center gap-2 rounded-full border border-border/80 bg-card/60 px-3 py-1 backdrop-blur">
-            <span aria-hidden className="size-1.5 animate-pulse-soft rounded-full bg-success" />
-            <span className="font-mono text-[10.5px] uppercase tracking-[0.2em] text-muted-foreground">
-              Security concepts — evolving
-            </span>
+    <section aria-labelledby="home-heading" className="border-b border-border/60">
+      <div className="mx-auto grid max-w-7xl gap-12 px-4 py-20 sm:px-6 md:grid-cols-12 md:items-end md:py-28 lg:px-8 lg:py-36">
+        <div className="md:col-span-8">
+          <p className="flex items-center gap-3 text-sm font-mono uppercase tracking-[0.16em] text-primary">
+            <span aria-hidden className="h-px w-8 bg-primary" />
+            Independent cybersecurity &amp; technology company
+          </p>
+          <h1 id="home-heading" className="mt-8 max-w-4xl text-balance text-5xl font-medium leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl">
+            Security engineered for <span className="font-serif font-normal italic text-primary">real systems.</span>
+          </h1>
+          <p className="mt-7 max-w-2xl text-pretty text-base leading-relaxed text-muted-foreground md:text-lg">
+            xZark works across cybersecurity, privacy, and secure technology engineering. We help organizations address the risks in digital products and infrastructure through clear architecture, disciplined implementation, and security-aware design.
+          </p>
+          <div className="mt-9 flex flex-col items-start gap-3 sm:flex-row sm:items-center">
+            <Button asChild size="lg" className="h-12 rounded-md bg-foreground px-5 text-sm font-medium text-background hover:bg-foreground/90">
+              <a href={`mailto:${siteConfig.email}?subject=Business%20inquiry`}>
+                Discuss a business inquiry <ArrowUpRight data-icon="inline-end" />
+              </a>
+            </Button>
+            <Button asChild size="lg" variant="ghost" className="h-12 rounded-md px-5 text-sm text-foreground hover:bg-accent/40">
+              <Link href="#approach">
+                Areas of work <ArrowDown data-icon="inline-end" />
+              </Link>
+            </Button>
           </div>
-        </motion.div>
+        </div>
 
-        {/* Editorial line */}
-        <motion.div
-          initial={{ opacity: 0, y: 8 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.05 }}
-          className="mt-6 grid grid-cols-1 gap-2 md:grid-cols-2"
-        >
-          <div>
-            <p className="font-mono text-[10.5px] uppercase tracking-[0.2em] text-primary">
-              Public infrastructure — technical view
-            </p>
-            <p className="mt-2 max-w-md text-sm leading-relaxed text-muted-foreground">
-              A technical view of zero-trust infrastructure, exploring strong authentication, isolation, and verifiable traceability.
-            </p>
-          </div>
-          <div className="md:text-right">
-            <p className="font-mono text-[10.5px] uppercase tracking-[0.2em] text-muted-foreground">
-              Status
-            </p>
-            <p className="mt-2 font-mono text-[11px] text-muted-foreground">
-              Research and development
-            </p>
-          </div>
-        </motion.div>
-
-        {/* Headline */}
-        <motion.h1
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.1 }}
-          className="mt-16 text-balance font-sans text-[15vw] leading-[0.92] tracking-tight md:mt-20 md:text-[10vw] lg:text-[8.4rem]"
-        >
-          <span className="block">
-            <span className="font-serif italic text-primary text-glow">secure</span>
-            <span className="text-foreground/90"> by</span>
-          </span>
-          <span className="block text-foreground">design.</span>
-        </motion.h1>
-
-        <motion.p
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.2 }}
-          className="mt-8 max-w-xl text-pretty text-base leading-relaxed text-muted-foreground md:text-lg"
-        >
-          xZark explores cybersecurity and privacy through technical research, engineering, and secure-by-design principles.
-        </motion.p>
-
-        {/* CTAs */}
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.3 }}
-          className="mt-10 flex flex-col items-start gap-3 sm:flex-row sm:items-center"
-        >
-          <Button
-            asChild
-            size="lg"
-            className="h-11 rounded-md bg-foreground px-5 text-sm font-medium text-background hover:bg-foreground/90"
-          >
-            <Link href="/contact">
-              Contact our team
-              <ArrowUpRight className="ml-1 size-4" />
-            </Link>
-          </Button>
-        </motion.div>
-
-        {/* Preview de terminal flutuante */}
-        <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.4 }}
-          className="mt-20 md:mt-24"
-        >
-          <TerminalPreview />
-        </motion.div>
+        <aside aria-label="xZark focus" className="border-t border-border/70 pt-5 md:col-span-4 md:pb-2">
+          <p className="text-sm font-mono uppercase tracking-[0.16em] text-muted-foreground">Company focus</p>
+          <p className="mt-3 text-xl font-medium tracking-tight">Security, privacy &amp; engineering</p>
+          <dl className="mt-7 flex flex-col">
+            <div className="flex items-start justify-between gap-4 border-t border-border/60 py-3">
+              <dt className="text-sm text-muted-foreground">Discipline</dt>
+              <dd className="text-right text-sm text-foreground">Cybersecurity</dd>
+            </div>
+            <div className="flex items-start justify-between gap-4 border-t border-border/60 py-3">
+              <dt className="text-sm text-muted-foreground">Perspective</dt>
+              <dd className="text-right text-sm text-foreground">Independent</dd>
+            </div>
+            <div className="flex items-start justify-between gap-4 border-y border-border/60 py-3">
+              <dt className="text-sm text-muted-foreground">Engagement</dt>
+              <dd className="text-right text-sm text-foreground">By inquiry</dd>
+            </div>
+          </dl>
+        </aside>
       </div>
     </section>
   )
 }
-
-/** Terminal preview — glassmorphism effect with realistic technical content */
-function TerminalPreview() {
-  return (
-    <div className="relative mx-auto max-w-4xl">
-      {/* Glow base */}
-      <div
-        aria-hidden
-        className="absolute -inset-x-10 -inset-y-6 -z-10 rounded-[28px] opacity-60 blur-3xl"
-        style={{
-          background:
-            "radial-gradient(closest-side, oklch(0.72 0.18 245 / 0.25), transparent)",
-        }}
-      />
-
-      <div className="overflow-hidden rounded-xl border border-border/80 bg-card/60 shadow-2xl backdrop-blur-xl">
-        {/* Header da janela */}
-        <div className="flex items-center justify-between border-b border-border/60 bg-background/40 px-4 py-2.5">
-          <div className="flex items-center gap-1.5">
-            <span className="size-2.5 rounded-full bg-destructive/60" />
-            <span className="size-2.5 rounded-full bg-warning/60" />
-            <span className="size-2.5 rounded-full bg-success/60" />
-          </div>
-          <span className="font-mono text-[10.5px] uppercase tracking-[0.2em] text-muted-foreground">
-            xzark.cli &nbsp;—&nbsp; ~/infra
-          </span>
-          <span className="font-mono text-[10.5px] text-muted-foreground">v12.4</span>
-        </div>
-
-        {/* Body */}
-        <div className="grid gap-0 md:grid-cols-[1fr_280px]">
-          <div className="p-5 font-mono text-[12.5px] leading-relaxed">
-            <Line prompt user="ops@xzark" host="prod">
-              xzark deploy --policy zero-trust --region global
-            </Line>
-            <Line type="info">
-              <span className="text-primary">›</span> Validating manifest …{" "}
-              <span className="text-success">ok</span>
-            </Line>
-            <Line type="info">
-              <span className="text-primary">›</span> Applying explicit security policies …{" "}
-              <span className="text-success">concept</span>
-            </Line>
-            <Line type="info">
-              <span className="text-primary">›</span> Reviewing identity boundaries …{" "}
-              <span className="text-success">concept</span>
-            </Line>
-            <Line type="info">
-              <span className="text-primary">›</span> Mapping observable events …{" "}
-              <span className="text-success">concept</span>
-            </Line>
-            <Line type="muted">
-              status: <span className="text-primary">research and development</span>
-            </Line>
-            <Line prompt user="ops@xzark" host="prod">
-              <span className="text-foreground">_</span>
-              <span className="ml-px inline-block h-3.5 w-2 animate-pulse bg-primary align-middle" />
-            </Line>
-          </div>
-
-          <aside className="hidden border-l border-border/60 bg-background/30 p-5 md:block">
-            <p className="font-mono text-[10.5px] uppercase tracking-[0.2em] text-muted-foreground">
-              Operating concept
-            </p>
-            <div className="mt-4 space-y-4 text-sm leading-relaxed text-muted-foreground">
-              <p>Explicit policies.</p>
-              <p>Identity at every layer.</p>
-              <p>Traceable events.</p>
-            </div>
-          </aside>
-        </div>
-      </div>
-    </div>
-  )
-}
-
-function Line({
-  children,
-  prompt,
-  user,
-  host,
-  type = "default",
-}: {
-  children: React.ReactNode
-  prompt?: boolean
-  user?: string
-  host?: string
-  type?: "default" | "info" | "success" | "muted"
-}) {
-  return (
-    <div className="flex gap-2">
-      {prompt ? (
-        <span className="text-muted-foreground">
-          <span className="text-primary">{user}</span>
-          <span>@</span>
-          <span className="text-foreground/80">{host}</span>
-          <span className="ml-1 text-muted-foreground">$</span>
-        </span>
-      ) : (
-        <span aria-hidden className="w-0" />
-      )}
-      <span
-        className={
-          type === "muted"
-            ? "text-muted-foreground"
-            : type === "success"
-              ? "text-foreground"
-              : "text-foreground/90"
-        }
-      >
-        {children}
-      </span>
-    </div>
-  )
-}
-

@@ -3,7 +3,7 @@ import { LegalPage } from "@/components/legal/legal-page"
 import { termsSections } from "@/lib/legal-content"
 import { legalMetadata, legalPublicationConfig } from "@/lib/legal-config"
 
-const description = "Terms governing use of the public xZark website, its content, and any features expressly made available."
+const description = "Terms for accessing and using the xZark website, its public content, and business inquiry channels."
 
 export const metadata: Metadata = legalMetadata({ title: "Terms of Service", description, path: "/terms" })
 

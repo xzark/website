@@ -6,7 +6,7 @@
  */
 import Link from "next/link"
 import { useEffect, useState } from "react"
-import { Menu, Search, X } from "lucide-react"
+import { Menu, X } from "lucide-react"
 import { Logo } from "./logo"
 import { mainNav } from "@/lib/site-config"
 import { cn } from "@/lib/utils"
@@ -53,13 +53,6 @@ export function Header() {
 
         {/* Right — actions */}
         <div className="flex items-center gap-2">
-          <button
-            type="button"
-            aria-label="Search"
-            className="hidden size-8 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-accent/40 hover:text-foreground md:inline-flex"
-          >
-            <Search className="size-4" />
-          </button>
           <Link
             href="/contact"
             className="hidden text-[13px] text-muted-foreground transition-colors hover:text-foreground md:inline-flex md:items-center md:px-3 md:py-1.5"

@@ -5,7 +5,7 @@ import { Footer } from "@/components/site/footer"
 import { PageHero } from "@/components/site/page-hero"
 import { FaqContent } from "@/components/legal/faq-content"
 
-const description = "Answers about xZark’s public website, cybersecurity research, privacy practices, and current availability."
+const description = "Answers about xZark, its cybersecurity and engineering focus, business inquiries, privacy, and careers."
 
 export const metadata: Metadata = {
   title: "FAQ",

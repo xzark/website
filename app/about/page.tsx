@@ -7,15 +7,16 @@ import { SectionHeader } from "@/components/site/section-header"
 import { CTA } from "@/components/landing/cta"
 
 export const metadata: Metadata = {
-  title: "About",
-  description: "xZark's mission and principles.",
+  title: "About xZark",
+  description: "Learn about xZark, an independent technology company focused on cybersecurity, privacy, and secure engineering.",
+  alternates: { canonical: "/about" },
 }
 
 const principles = [
-  { n: "01", title: "Security as a product", description: "We treat security as part of the design, not as a layer added later." },
-  { n: "02", title: "Verifiable privacy", description: "We prefer explicit controls, clear documentation, and hypotheses that can be evaluated." },
-  { n: "03", title: "Transparent engineering", description: "Architectural decisions and limits should be understandable to those who build and operate systems." },
-  { n: "04", title: "Secure default", description: "Good security choices should be the natural path, with lower operational complexity." },
+  { title: "Security by design", description: "Address security in architecture and implementation, not as an afterthought." },
+  { title: "Privacy with purpose", description: "Make data use, access, and protection deliberate and proportionate." },
+  { title: "Technical precision", description: "Ground decisions in the system context, explicit assumptions, and clear trade-offs." },
+  { title: "Accountable engineering", description: "Build controls that teams can understand, operate, and maintain." },
 ]
 
 export default function AboutPage() {
@@ -26,11 +27,29 @@ export default function AboutPage() {
       <main>
         <PageHero
           eyebrow="About xZark"
-          title={<>Security infrastructure with <span className="font-serif italic text-primary">clarity</span>.</>}
-          description="xZark is an independent initiative dedicated to cybersecurity and privacy research for modern digital systems."
+          title={<>Independent technology. <span className="font-serif italic text-primary">Security by design.</span></>}
+          description="xZark is an independent technology company focused on cybersecurity, privacy, and secure engineering for digital products and infrastructure."
         />
-        <section className="border-b border-border/60 bg-background py-20 md:py-28"><div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8"><div className="grid gap-10 md:grid-cols-12"><div className="md:col-span-4"><SectionHeader eyebrow="Manifesto" title={<>Our <span className="font-serif italic">mission</span>.</>} /></div><div className="md:col-span-8"><div className="space-y-6 text-pretty text-base leading-relaxed text-foreground/90 md:text-lg"><p>Cybersecurity does not have to be a set of promises that are hard to evaluate. It can be an engineering discipline, with explicit choices and known limits.</p><p>xZark investigates this idea through technical research on identity, protection, secrets, infrastructure, and networks.</p><p>We share concepts and confirmed results, without turning hypotheses into guarantees.</p></div></div></div></div></section>
-        <section className="border-b border-border/60 bg-background py-20 md:py-28"><div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8"><SectionHeader eyebrow="Principles" title={<>Four rules. <span className="font-serif italic">No shortcuts</span>.</>} /><div className="mt-12 grid grid-cols-1 gap-px overflow-hidden border border-border/60 md:grid-cols-2">{principles.map((p) => <div key={p.n} className="bg-card p-7 md:p-9" style={{ boxShadow: "0 0 0 1px var(--border)" }}><span className="font-mono text-[10.5px] uppercase tracking-[0.2em] text-primary">{p.n}</span><h3 className="mt-4 text-2xl font-medium tracking-tight">{p.title}</h3><p className="mt-3 text-sm leading-relaxed text-muted-foreground">{p.description}</p></div>)}</div></div></section>
+        <section className="border-b border-border/60 bg-background py-20 md:py-28">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div className="grid gap-10 md:grid-cols-12">
+              <div className="md:col-span-4"><SectionHeader eyebrow="Company profile" title={<>Our role in a <span className="font-serif italic">connected world.</span></>} /></div>
+              <div className="flex flex-col gap-6 text-pretty text-base leading-relaxed text-foreground/90 md:col-span-8 md:text-lg">
+                <p>Digital services rely on layers of software, identity, data, and infrastructure. Each layer creates security and privacy decisions that affect how organizations build and operate technology.</p>
+                <p>xZark works in this space, bringing a security-conscious engineering perspective to system architecture, application security, access, infrastructure, and data protection.</p>
+                <p className="text-muted-foreground">We engage with organizations and technology teams to understand their requirements and establish a clear scope for any proposed work. Availability and terms are confirmed directly for each engagement.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section className="border-b border-border/60 bg-background py-20 md:py-28">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <SectionHeader eyebrow="Principles" title={<>The standards behind <span className="font-serif italic">our work.</span></>} />
+            <div className="mt-12 grid grid-cols-1 gap-px overflow-hidden border border-border/60 md:grid-cols-2">
+              {principles.map((principle) => <article key={principle.title} className="bg-card p-7 md:p-9" style={{ boxShadow: "0 0 0 1px var(--border)" }}><h3 className="text-xl font-medium tracking-tight">{principle.title}</h3><p className="mt-3 text-sm leading-relaxed text-muted-foreground">{principle.description}</p></article>)}
+            </div>
+          </div>
+        </section>
         <CTA />
       </main>
       <Footer />

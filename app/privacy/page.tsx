@@ -3,7 +3,7 @@ import { LegalPage } from "@/components/legal/legal-page"
 import { privacySections } from "@/lib/legal-content"
 import { legalMetadata, legalPublicationConfig } from "@/lib/legal-config"
 
-const description = "How xZark handles personal data on its public website, including known data flows, individual rights, and current limitations."
+const description = "Learn how the xZark website handles privacy preferences, optional analytics, email inquiries, and privacy requests."
 
 export const metadata: Metadata = legalMetadata({ title: "Privacy Policy", description, path: "/privacy" })
 

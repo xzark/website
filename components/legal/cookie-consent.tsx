@@ -67,7 +67,7 @@ export function CookieConsentBanner() {
           <input type="checkbox" checked={analytics} onChange={(event) => setAnalytics(event.target.checked)} className="mt-1 accent-primary" />
           <span><span className="font-medium">Analytics</span><span className="block text-xs leading-relaxed text-muted-foreground">Enables cookieless Vercel Web Analytics in production.</span></span>
         </label>
-        <p className="mt-3 text-xs text-muted-foreground">Functional and advertising cookies are not currently configured.</p>
+        <p className="mt-3 text-xs text-muted-foreground">The site does not use functional or advertising cookies.</p>
         <button type="button" onClick={() => choose(analytics)} className="mt-4 border border-primary px-3 py-2 text-xs font-medium text-primary transition-colors hover:bg-primary/10">Save Preferences</button>
       </div>}
     </aside>
@@ -101,7 +101,7 @@ export function CookiePreferencesManager() {
         <input type="checkbox" checked={analytics} onChange={(event) => { setAnalytics(event.target.checked); setSaved(false) }} className="mt-1 accent-primary" />
         <span><span className="font-medium">Analytics</span><span className="block text-xs leading-relaxed text-muted-foreground">Optional, cookieless Vercel Web Analytics in production.</span></span>
       </label> : <p className="mt-4 text-sm text-muted-foreground">Current analytics preference: {analytics ? "allowed" : "off"}.</p>}
-      <p className="mt-3 text-xs text-muted-foreground">Functional and advertising cookies are not currently configured.</p>
+      <p className="mt-3 text-xs text-muted-foreground">The site does not use functional or advertising cookies.</p>
       <div className="mt-5 flex flex-wrap gap-2">
         <button type="button" onClick={() => choose(true)} className="border border-primary bg-primary px-3 py-2 text-xs font-medium text-primary-foreground transition-opacity hover:opacity-90">Accept All</button>
         <button type="button" onClick={() => choose(false)} className="border border-border px-3 py-2 text-xs font-medium transition-colors hover:border-primary/60">Reject Non-Essential</button>

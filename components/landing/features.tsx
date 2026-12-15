@@ -1,86 +1,43 @@
-/**
- * Features — technical differentiators of the xZark platform.
- * 3x2 grid with icons, titles, and concise descriptions.
- */
-import {
-  Cpu,
-  EyeOff,
-  GitBranch,
-  Globe,
-  Layers,
-  TerminalSquare,
-} from "lucide-react"
 import { SectionHeader } from "@/components/site/section-header"
 
-const features = [
+const focusAreas = [
   {
-    icon: Layers,
-    title: "Zero Trust by design",
-    description:
-      "No request is trusted by default. Every interaction is authenticated, authorized, and encrypted — including internal traffic.",
+    title: "Application security",
+    question: "How can teams identify and reduce security risk across the software lifecycle?",
+    direction: "Security-aware design and engineering for applications, interfaces, and the systems that support them.",
   },
   {
-    icon: Cpu,
-    title: "Isolated hardware",
-    description:
-      "An isolation concept for sensitive workloads, with explicit and verifiable access boundaries.",
+    title: "Identity & access",
+    question: "How should people, services, and workloads receive only the access they need?",
+    direction: "Clear authentication, authorization, least-privilege policies, and accountable access decisions.",
   },
   {
-    icon: EyeOff,
-    title: "Verifiable privacy",
-    description:
-      "We explore end-to-end encryption and models that give organizations greater control over their keys.",
-  },
-  {
-    icon: Globe,
-    title: "Regional sovereignty",
-    description:
-      "A concept for regional policies that help organizations define where their data can operate.",
-  },
-  {
-    icon: TerminalSquare,
-    title: "Programmable API-first",
-    description:
-      "An API-first architecture designed for modern stacks and evolving through research and development.",
-  },
-  {
-    icon: GitBranch,
-    title: "Immutable audit",
-    description:
-      "We research verifiable traceability models for security events without presenting future controls as available operations.",
+    title: "Infrastructure & privacy",
+    question: "How can infrastructure protect sensitive workloads and data without obscuring how controls work?",
+    direction: "Security architecture, isolation, data protection, and privacy-conscious system design.",
   },
 ]
 
 export function Features() {
   return (
-    <section
-      aria-labelledby="features-heading"
-      className="relative border-b border-border/60 bg-background py-20 md:py-28"
-    >
+    <section id="approach" aria-labelledby="approach-heading" className="scroll-mt-20 border-b border-border/60 bg-background py-20 md:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
-          eyebrow="Engineering"
-          title={<>Built by engineers, <br className="hidden md:block" /><span className="font-serif italic">for</span> engineers.</>}
-          description="Every technical decision is public, auditable, and reproducible. No black boxes, no vague promises."
+          eyebrow="Areas of work"
+          headingId="approach-heading"
+          title={<>A clear scope. <span className="font-serif font-normal italic">A disciplined approach.</span></>}
+          description="xZark focuses on practical security and privacy challenges across software and infrastructure. Engagement scope and availability are confirmed directly for each inquiry."
         />
 
-        <div className="mt-14 grid grid-cols-1 gap-px overflow-hidden border border-border/60 md:grid-cols-2 lg:grid-cols-3">
-          {features.map((f) => {
-            const Icon = f.icon
-            return (
-              <div
-                key={f.title}
-                className="relative bg-card p-7 transition-colors hover:bg-card/60"
-                style={{ boxShadow: "0 0 0 1px var(--border)" }}
-              >
-                <div className="inline-flex size-9 items-center justify-center rounded-md border border-border/80 bg-background/60">
-                  <Icon className="size-4 text-primary" />
-                </div>
-                <h3 className="mt-5 text-base font-medium tracking-tight">{f.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{f.description}</p>
-              </div>
-            )
-          })}
+        <div className="mt-14 flex flex-col border-y border-border/70 md:flex-row">
+          {focusAreas.map((area) => (
+            <article key={area.title} className="flex flex-1 flex-col border-b border-border/70 py-7 md:border-b-0 md:border-r md:px-7 md:first:pl-0 md:last:border-r-0 md:last:pr-0 first:pt-7 last:pb-7 md:py-8">
+              <p className="text-sm font-mono uppercase tracking-[0.12em] text-primary">Specialization</p>
+              <h3 className="mt-5 text-2xl font-medium tracking-tight">{area.title}</h3>
+              <p className="mt-4 text-base leading-relaxed text-foreground/90">{area.question}</p>
+              <p className="mt-5 text-sm leading-relaxed text-muted-foreground">{area.direction}</p>
+            </article>
+          ))}
         </div>
       </div>
     </section>
