@@ -26,21 +26,20 @@ const instrumentSerif = Instrument_Serif({
 export const metadata: Metadata = {
   metadataBase: new URL("https://xzark.co"),
   title: {
-    default: "xZark — Cybersecurity & Privacy Infrastructure",
+    default: "xZark — Cybersecurity & Privacy Research",
     template: "%s — xZark",
   },
   description:
-    "Cybersecurity and privacy infrastructure for modern digital systems. Authentication, application protection, and security engineering in continuous evolution.",
+    "xZark is an independent initiative researching cybersecurity and privacy for modern digital systems. Its work is currently in research and development.",
   keywords: [
-    "cybersecurity",
-    "privacy",
-    "zero trust",
-    "infrastructure",
+    "cybersecurity research",
+    "privacy research",
+    "security engineering",
+    "digital systems",
   ],
   authors: [{ name: "xZark" }],
   creator: "xZark",
   publisher: "xZark",
-  generator: "xZark Platform",
   applicationName: "xZark",
   referrer: "strict-origin-when-cross-origin",
   formatDetection: {
@@ -53,15 +52,15 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://xzark.co",
     siteName: "xZark",
-    title: "xZark — Cybersecurity & Privacy Infrastructure",
+    title: "xZark — Cybersecurity & Privacy Research",
     description:
-      "Research in cybersecurity and privacy for modern digital systems.",
+      "Independent research into cybersecurity and privacy for modern digital systems."
   },
   twitter: {
     card: "summary_large_image",
-    title: "xZark — Cybersecurity & Privacy Infrastructure",
+    title: "xZark — Cybersecurity & Privacy Research",
     description:
-      "Research in cybersecurity and privacy for modern digital systems.",
+      "Independent research into cybersecurity and privacy for modern digital systems.",
   },
   // Robots — defensive; sensitive areas are kept out of the index (configured in robots.ts)
   robots: {

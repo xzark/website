@@ -8,6 +8,7 @@ export const siteConfig = {
   email: "contact@xzark.co",
   twitter: "@xzark",
   github: "https://github.com/xzark",
+  sourceRepository: "https://github.com/xzark/website",
   linkedin: "https://linkedin.com/company/xzarkinc",
   businessAddress: "[BUSINESS ADDRESS TO BE CONFIRMED]",
   locales: ["en"] as const,

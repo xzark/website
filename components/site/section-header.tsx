@@ -7,6 +7,7 @@ import { cn } from "@/lib/utils"
 interface SectionHeaderProps {
   eyebrow?: React.ReactNode
   title: React.ReactNode
+  headingId?: string
   description?: React.ReactNode
   align?: "left" | "center"
   className?: string
@@ -16,6 +17,7 @@ export function SectionHeader({
   eyebrow,
   title,
   description,
+  headingId,
   align = "left",
   className,
 }: SectionHeaderProps) {
@@ -35,7 +37,7 @@ export function SectionHeader({
           </span>
         </div>
       )}
-      <h2 className="text-balance text-3xl font-medium leading-[1.1] tracking-tight md:text-4xl lg:text-5xl">
+      <h2 id={headingId} className="text-balance text-3xl font-medium leading-[1.1] tracking-tight md:text-4xl lg:text-5xl">
         {title}
       </h2>
       {description && (
