@@ -38,8 +38,8 @@ export default function Error({
         <h1 className="mb-3 text-balance font-serif text-3xl italic text-foreground">
           Something unexpected happened
         </h1>
-        <p className="mb-2 text-pretty text-sm leading-relaxed text-muted-foreground">
-          Our team has been notified automatically. You can try again
+          <p className="mb-2 text-pretty text-sm leading-relaxed text-muted-foreground">
+          An unexpected error prevented this page from loading. Try again
           or return to the home page.
         </p>
         {error.digest && (

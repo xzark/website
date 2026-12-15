@@ -41,7 +41,7 @@ export function Footer() {
           <div className="col-span-2">
             <Logo />
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">
-              Cybersecurity and privacy research focused on technical clarity and verifiable principles.
+              Independent cybersecurity, privacy, and technology engineering for digital products and infrastructure.
             </p>
             <div className="mt-6 flex items-center gap-2">
               <a
