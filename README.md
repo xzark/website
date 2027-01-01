@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# xZark
 
-## Getting Started
+**Infraestrutura de cibersegurança e privacidade.**
 
-First, run the development server:
+A xZark reúne segurança, identidade, criptografia e proteção de aplicações em uma única plataforma, para empresas que tratam segurança como parte central da arquitetura.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+> **Status:** em pré-lançamento. A plataforma ainda não está disponível.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## O que a plataforma propõe
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Área | Descrição |
+| --- | --- |
+| Identidade e acesso | Autenticação com sessões seguras, controle por papéis (RBAC) e políticas centralizadas |
+| Cofre criptografado | Gestão de segredos, rotação automática e criptografia de ponta a ponta |
+| Proteção global | Proteção distribuída, com baixa latência e isolamento |
+| Observabilidade | Auditoria em tempo real, logs imutáveis e telemetria contínua |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Produtos
 
-## Learn More
+A linha inclui **xAuth**, **xShield**, **xVault**, **xCloud** e **xGate**.
 
-To learn more about Next.js, take a look at the following resources:
+## Princípios
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Arquitetura zero trust
+- Segurança desde o desenho
+- Privacidade como requisito
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Links
 
-## Deploy on Vercel
+- Site: https://xzark.co
+- Produtos: https://www.xzark.co/products
+- Contato e pedido de acesso: https://www.xzark.co/contact
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Licença
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+© xZark. Todos os direitos reservados.
