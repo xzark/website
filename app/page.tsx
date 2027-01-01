@@ -51,12 +51,12 @@ export default function ComingSoonPage() {
           <div className="flex items-center gap-4 text-xs text-muted-foreground">
             <div className="flex items-center gap-2">
               <ShieldCheck className="size-3.5 text-success" />
-              <span>SOC 2 · ISO 27001</span>
+              <span>Security</span>
             </div>
 
             <div className="flex items-center gap-2">
               <Globe2 className="size-3.5 text-primary" />
-              <span>32 regiões globais</span>
+              <span>Brazil</span>
             </div>
           </div>
         </motion.div>
@@ -230,7 +230,7 @@ function PreviewPanel() {
         </div>
 
         {/* Body */}
-        <div className="grid gap-0 lg:grid-cols-[1fr_260px]">
+        <div className="grid gap-0">
           <div className="p-5 font-mono text-[12.5px] leading-relaxed">
             <TerminalLine prompt user="ops@xzark" host="prod">
               xzark deploy --policy zero-trust
@@ -266,37 +266,6 @@ function PreviewPanel() {
               <span className="ml-px inline-block h-3.5 w-2 animate-pulse bg-primary align-middle" />
             </TerminalLine>
           </div>
-
-          {/* Sidebar */}
-          <aside className="border-l border-border/60 bg-background/30 p-5">
-            <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted-foreground">
-              Live Telemetry
-            </p>
-
-            <div className="mt-5 space-y-5">
-              <Status
-                label="Identity"
-                value="Operational"
-                good
-              />
-
-              <Status
-                label="xVault"
-                value="Secured"
-                good
-              />
-
-              <Status
-                label="xShield"
-                value="Deploying"
-              />
-
-              <Status
-                label="Global edge"
-                value="Monitoring"
-              />
-            </div>
-          </aside>
         </div>
       </div>
     </div>
@@ -369,38 +338,6 @@ function InfoCard({
       <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
         {description}
       </p>
-    </div>
-  );
-}
-
-function Status({
-  label,
-  value,
-  good,
-}: {
-  label: string;
-  value: string;
-  good?: boolean;
-}) {
-  return (
-    <div className="flex items-center justify-between border-b border-border/50 pb-4 last:border-none last:pb-0">
-      <p className="font-mono text-[10.5px] uppercase tracking-[0.18em] text-muted-foreground">
-        {label}
-      </p>
-
-      <div className="flex items-center gap-2">
-        <span
-          className={
-            good
-              ? "size-2 rounded-full bg-success"
-              : "size-2 rounded-full bg-warning"
-          }
-        />
-
-        <span className="font-mono text-[11px] text-foreground">
-          {value}
-        </span>
-      </div>
     </div>
   );
 }
