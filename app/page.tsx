@@ -44,7 +44,7 @@ export default function ComingSoonPage() {
             />
 
             <span className="font-mono text-[10.5px] uppercase tracking-[0.2em] text-muted-foreground">
-              Plataforma indisponível temporariamente
+              Estamos preparando algo extraordinário
             </span>
           </div>
 
@@ -75,7 +75,7 @@ export default function ComingSoonPage() {
                 <Sparkles className="size-3.5 text-primary" />
 
                 <span className="font-mono text-[10.5px] uppercase tracking-[0.22em] text-primary">
-                  Infrastructure Platform 12.0
+                  The Future of Digital Infrastructure
                 </span>
               </motion.div>
 
@@ -86,14 +86,15 @@ export default function ComingSoonPage() {
                 className="mt-10 text-balance font-sans text-[15vw] leading-[0.9] tracking-tight md:text-[10vw] lg:text-[8rem]"
               >
                 <span className="block">
+                  Engineering the{" "}
                   <span className="font-serif italic text-primary text-glow">
-                    secure
-                  </span>{" "}
-                  infrastructure
+                    future
+                  </span>
+                  .
                 </span>
 
                 <span className="block text-foreground/90">
-                  coming soon.
+                  We are almost there.
                 </span>
               </motion.h1>
 
@@ -103,9 +104,9 @@ export default function ComingSoonPage() {
                 transition={{ duration: 0.6, delay: 0.2 }}
                 className="mt-8 max-w-2xl text-pretty text-base leading-relaxed text-muted-foreground md:text-lg"
               >
-                xZark é uma infraestrutura moderna de segurança, identidade,
-                criptografia e proteção de aplicações construída para empresas
-                que tratam segurança como arquitetura central.
+                A xZark está construindo uma nova geração de soluções
+                tecnológicas, desenvolvidas para transformar a maneira como
+                empresas operam, protegem e escalam seus negócios.
               </motion.p>
 
               {/* Metrics */}
