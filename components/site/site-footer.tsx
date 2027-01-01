@@ -4,7 +4,6 @@ import { ArrowUpRight, Mail } from "lucide-react";
 import { siteConfig } from "@/lib/site-config";
 
 const socialLinks = [
-  { label: "GitHub", href: siteConfig.github },
   { label: "LinkedIn", href: siteConfig.linkedin },
   { label: "X", href: `https://x.com/${siteConfig.twitter.replace("@", "")}` },
 ];

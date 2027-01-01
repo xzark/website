@@ -8,9 +8,9 @@ export const siteConfig = {
   description:
     "Infraestrutura de cibersegurança e privacidade engenheirada para empresas modernas.",
   email: "contact@xzark.co",
-  twitter: "@xzark",
+  twitter: "@xzarkinc",
   github: "https://github.com/xzark",
-  linkedin: "https://linkedin.com/company/xzarkinc",
+  linkedin: "https://linkedin.com/company/xzark",
   // Idiomas suportados
   locales: ["pt-BR", "en", "es"] as const,
   defaultLocale: "pt-BR" as const,

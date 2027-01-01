@@ -86,15 +86,14 @@ export default function ComingSoonPage() {
                 className="mt-10 text-balance font-sans text-[15vw] leading-[0.9] tracking-tight md:text-[10vw] lg:text-[8rem]"
               >
                 <span className="block">
-                  Engineering the{" "}
+                  Engineering{" "}
                   <span className="font-serif italic text-primary text-glow">
-                    future
+                    the
                   </span>
-                  .
                 </span>
 
                 <span className="block text-foreground/90">
-                  We are almost there.
+                  future.
                 </span>
               </motion.h1>
 
